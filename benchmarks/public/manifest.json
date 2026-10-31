@@ -1,0 +1,16 @@
+{
+  "dataset": "LoCoMo",
+  "revision": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+  "source": "https://github.com/snap-research/locomo",
+  "upstream_git_blob_sha": "d95b872480b413d935821fdc3c84f8a8f5f29e73",
+  "local_sha256": "a8984454103b7dda405e5fa1378119544e3fa30c8d113dc659c22d4626b149b4",
+  "license": "CC-BY-NC-4.0",
+  "use": "personal noncommercial research only",
+  "attribution": "Maharana, Lee, Tulyakov, Bansal, Barbieri and Fang. Evaluating Very Long-Term Conversational Memory of LLM Agents. ACL 2024. https://aclanthology.org/2024.acl-long.747/",
+  "modification": "First four conversations in upstream order; text and QA only; images and other fields removed. Format compacted.",
+  "split": "conv-26 pilot; conv-30/conv-41/conv-42 main. No training.",
+  "retention": "versioned public research fixture; not managed personal memory",
+  "contamination": "Public annotations and histories; prior exposure cannot be ruled out.",
+  "accessed_at": "2026-10-31",
+  "transport": "GitHub connector; CLI transport failed after initial metadata reads"
+}
