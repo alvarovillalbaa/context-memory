@@ -1,0 +1,25 @@
+{
+  "package": "eng-research-specs-2026-10-28.zip",
+  "files": [
+    {
+      "member": "eng-research-specs-2026-10-28/specs/ai/AI-05-context-memory.md",
+      "path": "docs/sources/AI-05-context-memory.md",
+      "sha256": "88f857ddc28f9ed0eb4d3006573d2f9697a05c394807e0f12347c98329ac946b"
+    },
+    {
+      "member": "eng-research-specs-2026-10-28/01-research-method.md",
+      "path": "docs/sources/01-research-method.md",
+      "sha256": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e"
+    },
+    {
+      "member": "eng-research-specs-2026-10-28/02-interface-contracts.md",
+      "path": "docs/sources/02-interface-contracts.md",
+      "sha256": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499"
+    },
+    {
+      "member": "eng-research-specs-2026-10-28/03-execution-plan.md",
+      "path": "docs/sources/03-execution-plan.md",
+      "sha256": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945"
+    }
+  ]
+}

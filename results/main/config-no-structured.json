@@ -1,0 +1,1 @@
+{"arm":"no-structured","query_tokens":600,"reader":"local-scalar-v1; exact lookup, sum, order and constraint; no model","source_priority":{"approved":10,"rumor":1},"tracks":["query","lifecycle"]}

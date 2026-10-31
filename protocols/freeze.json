@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "code_revision": "4b88fdd8f006e5cfa4d8378717292f98125a3c8b",
+  "created_at": "2026-10-31T19:51:06.559643+00:00",
+  "files": {
+    "benchmarks/public/LICENSE.txt": "3711f963c05d0be80d53e5923308a6dee31b203da23435c9cfb7c7b6e4dd5e19",
+    "benchmarks/public/locomo-text-subset.json": "a8984454103b7dda405e5fa1378119544e3fa30c8d113dc659c22d4626b149b4",
+    "benchmarks/public/manifest.json": "d5dbcc84a5d22213878fd46d9a6d1bf4347be2b36bcfdba907c57a39d71e7da6",
+    "experiments/envelopes.py": "81d94db5fbd184289f0a96166564b6a682ad188bf8a7076230e72b8b9842bfa0",
+    "experiments/fixtures.py": "f9eaac96c277d15beaa83ee8777683cde0e0e39b172ee5801fdadb6537f0e112",
+    "experiments/lifecycle.py": "69174322cec245a9160f9ea6b7cdd6f92b234c07e883c4c2eae6d17fd52dc947",
+    "experiments/public.py": "c844bf51821a39409d710dd1fc0b5d9b07f727822fb70c40434587e1b18dd8e7",
+    "experiments/study.py": "6e1bd4556eeb350af3fca679be4f7446896df93a5d95fc250b160f8957a1eaf8",
+    "protocols/study.json": "217093993b4d50617cc0673b608ddde8f29b25cbcfc76ecb656a816f32a9cd15",
+    "pyproject.toml": "e2bae3edd709ecb729b9cd62aa72c9d8716b85cabf2fd8eedc3a375561a74b47",
+    "schemas/ContextBundle.schema.json": "8f2abb0f92cc4e1286d24c2c411700ca9651c4e54376e125bce742caaba00e21",
+    "schemas/MemoryEvent.schema.json": "f7662d599493b132c7c16ace9269b673ba6022957a7e1af4d4b7ff9bd910350e",
+    "schemas/MemoryRequest.schema.json": "6d098bd3fca30e9668386a95ded3d88ed5a1718326563c64bd5e6e31ee96d68f",
+    "schemas/PortableState.schema.json": "a11f6b545df7d397ebcce744387ab752d34eb625fcb685a0c1fca481d46abeb3",
+    "src/context_memory/__init__.py": "b6204ea12e6aa12e85990ce209cf713dd29737e5fdf1da53832a0131c2b3da48",
+    "src/context_memory/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/context_memory/cli.py": "714bb225683bb9d33b421b19a14d46d428a0c251efe206c441fce48324379c69",
+    "src/context_memory/events.py": "b45b5419f1670270e03d5fd571e3edd0501ac382492ab5a1525bed11a8474de8",
+    "src/context_memory/examples.py": "df5c62f944093215ecfa3a1574176eae400c51f5e27d620bed2892c0a2723ec6",
+    "src/context_memory/memory.py": "c1a157e217ab2b5fc88449ab81f49b3f43ecbae4f88c7ef4f57eb61b4152cb8b",
+    "src/context_memory/storage.py": "fc7c57735eddead07f30e3b74a235f57c5e23a9e16425100b834a4b124b1b5ad",
+    "src/context_memory/views.py": "a7543f8c1a3a9436927e160d3b012944e1446df24208311ac85e640c5324382f"
+  },
+  "main_sample_manifest_id": "26b96982a270f83bfcb17dba3a2b2ec47418f5fc7d9a303744794c0a56a95799",
+  "pilot_decision": "docs/results/2026/10-31/pilot.md",
+  "planned_stories": 24,
+  "reason": "Degenerate zero pilot paired SD; use fixed 24-story cap, no population power claim."
+}

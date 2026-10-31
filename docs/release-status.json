@@ -1,0 +1,27 @@
+{
+  "spec": "AI-05",
+  "development_state": "verified_locally",
+  "repository": "alvarovillalbaa/context-memory",
+  "visibility": "private",
+  "publication": "pending",
+  "human_audit": "deferred_by_user",
+  "full_human_research_acceptance": false,
+  "proof": {
+    "unit_tests": 30,
+    "synthetic_rows_replayed": 8736,
+    "public_rows_replayed": 288,
+    "main_independent_stories": 24,
+    "public_main_independent_conversations": 3,
+    "lifecycle_cases": 8,
+    "fnd01_envelopes": 42,
+    "gitless_export": "PASS",
+    "source_export_receipt": "docs/results/2026/10-31/source-export.json",
+    "temporary_resources_removed": true,
+    "provider_calls": 0,
+    "purchased_spend": 0,
+    "fresh_installation": false,
+    "hosted_ci": false
+  },
+  "research_conclusion": "Primary temporal superiority threshold not met; retain null finding. Public oracle exact match is zero with the fixed sentence reader.",
+  "operating_limit": "Local synthetic/research memory only; no production identity or hosted deletion qualification."
+}
