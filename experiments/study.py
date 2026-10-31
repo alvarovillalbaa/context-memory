@@ -16,6 +16,7 @@ from time import perf_counter
 from context_memory import Memory
 from context_memory.events import digest, encoded, tokens
 from context_memory.memory import authorized, read
+from context_memory.views import summary
 from experiments.fixtures import stories, manifest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,7 +38,8 @@ def percentile(values, fraction):
     return values[min(len(values) - 1, int((len(values) - 1) * fraction))] if values else None
 
 
-def paired(rows, candidate="structured", baseline="summary", bootstrap=1000):
+def paired(rows, candidate="structured", baseline="summary", bootstrap=1000, regime=None, track=None):
+    rows = [r for r in rows if (regime is None or r["regime"] == regime) and (track is None or r["track"] == track)]
     by_key = {(r["id"], r["track"], r["arm"]): r for r in rows}
     groups = defaultdict(list)
     for row in rows:
@@ -66,6 +68,12 @@ def synth(stage, count, protocol):
         base_footprint = memory.footprint()["stored_bytes"]
         input_bytes = len(encoded(group["records"]))
         summary_bytes = sum(len(encoded(r)) for r in group["records"] if r["kind"] == "summary")
+        began = perf_counter()
+        by_id = {r["id"]: r for r in group["records"]}
+        for r in group["records"]:
+            if r["kind"] == "summary":
+                assert summary([by_id[p] for p in r["parents"]], r["id"]) == r
+        summary_refresh_ms = (perf_counter() - began) * 1000
         for track in ["query", "lifecycle"]:
             for arm in ARMS:
                 for case in group["cases"]:
@@ -135,6 +143,7 @@ def synth(stage, count, protocol):
         resources.append({"group": group["group"], "input_bytes": input_bytes,
                           "stored_bytes": base_footprint, "summary_bytes": summary_bytes,
                           "ingest_ms": ingest_ms, "summary_generation": "deterministic scalar compression",
+                          "summary_refresh_ms": summary_refresh_ms,
                           "embedding_calls": 0, "model_calls": 0, "spend": {"amount": 0, "currency": "EUR"}})
     return groups, rows, resources, packets
 
@@ -158,14 +167,22 @@ def analyze(rows, resources):
                                      "p95_latency_ms": percentile([r["latency_ms"] for r in selected], .95),
                                      "truncated_queries": sum(r["truncation"] > 0 for r in selected),
                                      "mean_context_bytes": means("context_bytes")})
+                abstentions = [r for r in selected if r["answer"]["status"] == "abstain"]
+                constraints = [r for r in selected if r["kind"] == "constraint"]
+                summary_rows[-1]["abstention_precision"] = statistics.mean(r["correct"] for r in abstentions) if abstentions else None
+                summary_rows[-1]["constraint_accuracy"] = statistics.mean(r["correct"] for r in constraints)
     production = [r for r in rows if r["arm"] in ["recent", "full", "summary", "lexical", "structured"]]
     return {"summaries": summary_rows, "temporal_paired": paired(rows),
             "temporal_vs_full": paired(rows, baseline="full"),
+            "temporal_by_regime_track": [{"regime": regime, "track": track,
+                **paired(rows, regime=regime, track=track)} for regime in sorted({r["regime"] for r in rows})
+                for track in ["query", "lifecycle"]],
             "lifecycle_gate_leaks": sum(r["leaks"] for r in production),
             "deadline_overshoots": sum(r["deadline_overshoot"] for r in rows),
             "resources": {"stored_bytes": sum(r["stored_bytes"] for r in resources),
                           "ingested_bytes": sum(r["input_bytes"] for r in resources),
                           "ingestion_ms": sum(r["ingest_ms"] for r in resources),
+                          "summary_refresh_ms": sum(r["summary_refresh_ms"] for r in resources),
                           "provider_calls": 0, "spend_eur": 0},
             "error_taxonomy": dict(__import__("collections").Counter(
                 r["answer"]["status"] if not r["correct"] else "correct" for r in production))}
