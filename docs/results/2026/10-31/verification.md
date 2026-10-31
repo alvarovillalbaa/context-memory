@@ -36,3 +36,18 @@ three Markdown hard-break spaces in the byte-exact imported AI-05 source spec.
 Those original bytes are preserved by its provenance hash. The same diff check
 over all authored files (excluding that one immutable source snapshot) passed.
 No test, CI check or whitespace configuration was disabled.
+
+PR #1 merged at `2026-10-31T19:59:35Z`, merge commit
+`ce91a5fc371e3a25c72e62b58821e349576e02a7`. Its Git tree
+`158b2e312c0bd8236a0660e37c3e7d823b6a7d07` exactly equals accepted head
+`8bd257ca390be4b12ae0925928a72456069ede64`. Local main fast-forwarded without
+resets or history rewrites. A scoped comparison confirms source, experiments,
+scripts, tests, schemas, protocols, benchmark, examples, results and reports are
+byte-identical to the isolated verified revision. Only delivery receipts/docs
+were added afterward. Branch metadata reported `protected: false`; ordinary
+merge used an expected-head check and no administrator override.
+
+The repository integration independently started automatic code/security
+reviews on the earlier PR head. They were not configured merge gates and are
+not claimed complete. No reviewer was requested by this task. The user's
+human-review deferral remains recorded separately from those integrations.
