@@ -25,3 +25,14 @@ explained in the report.
 Final publication and merge identity are recorded in `docs/release-status.json`.
 Fresh installation, hosted CI, real-user histories, model-reader quality,
 external copies and secure physical erasure remain unverified.
+
+PR #1 was published against the private repository's initialized main. Exact-head
+status and workflow queries returned no configured statuses/runs; no hosted-CI
+success is claimed. The PR was mergeable with no base conflict. Branch-rules API
+access returned the account-plan 403; no rule or visibility setting was changed.
+
+Working-tree `git diff --check` passed. The complete PR whitespace check flags
+three Markdown hard-break spaces in the byte-exact imported AI-05 source spec.
+Those original bytes are preserved by its provenance hash. The same diff check
+over all authored files (excluding that one immutable source snapshot) passed.
+No test, CI check or whitespace configuration was disabled.
