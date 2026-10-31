@@ -1,0 +1,1 @@
+{"as_of":"2026-02-01T00:00:00Z","keys":["setting"],"known_at":"2026-02-01T00:00:00Z","max_bytes":4096,"max_latency_ms":1000,"max_tokens":1024,"operation":"lookup","principal":"researcher","purpose":"benchmark","query":"approved setting","scope":"research","strategy":"structured","tenant":"tenant-a"}
