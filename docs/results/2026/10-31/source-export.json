@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "revisions": {
+    "memory": "5908c26709f35ac6e62f66b08225311965fefbbc",
+    "contracts": "0060f9af3a4158136b546f2b8ca195c49182d498"
+  },
+  "archive_sha256": {
+    "memory": "e67a53244d4b60d16b4549261ad6378b73f9f79c45b5ce7e3507cb79f4573117",
+    "contracts": "6dfeae2f74ca9d175ea2fa953076391e5aaff2dd73d71295950063edebfdbb00"
+  },
+  "export_bytes": 10711040,
+  "network": "disabled by Python audit hook",
+  "mode": "gitless source exports with existing read-only dependencies",
+  "fresh_installation": false,
+  "temporary_resources_removed": true,
+  "returncode": 0,
+  "stdout": "{\"cli\": \"PASS\", \"domain_schemas\": 4, \"fnd01_envelopes\": 42, \"fresh_installation\": false, \"human_audit\": false, \"lifecycle_cases\": 8, \"public_rows_replayed\": 288, \"status\": \"PASS\", \"synthetic_rows_replayed\": 8736, \"unit_tests\": 30, \"world_truth\": \"independent explicit checker\"}\n",
+  "stderr": "..............................\n----------------------------------------------------------------------\nRan 30 tests in 0.009s\n\nOK\n"
+}
