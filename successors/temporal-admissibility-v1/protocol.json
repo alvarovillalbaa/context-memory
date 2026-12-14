@@ -1,0 +1,11 @@
+{
+  "profile": "ai05-temporal-admissibility/1.0.0",
+  "classification": "Exploratory exposed T2 integrity correction; no new empirical or independent confirmatory observations",
+  "acceptance_boundary": "Explicit opt-in temporal admission; unchanged0.1record/bundle shapes and original selection/reader semantics on admitted instants",
+  "timestamp_policy": "RFC3339-shaped date-time with explicit Z or signedHH:MM offset; offsetHH<=23/MM<=59; legacy-supported calendar/clock; all nonzero fraction digits fit six decimal places. Longer zero extension accepted without rewriting inputs. No leap-second or arbitrary-fraction engine.",
+  "boundaries": ["ingest", "correct", "query", "prepare", "finish", "read", "export", "import_state", "invalidate", "revoke", "delete", "footprint"],
+  "stored_state": "Validate every stored event before legacy use or mutation; do not round, repair or delete unsupported timestamps. JSON interrupted-file cleanup follows successful operation checks.",
+  "diagnostics": ["published/observed future evidence admitted after fractional truncation", "valid-from future evidence admitted after fractional truncation", "malformed offset00:60 normalization", "exact microsecond and zero-extension compatibility", "equivalent-offset compatibility", "before-mutation rejection across public boundaries and stored state"],
+  "source_change_policy": "Freeze after source review and before first diagnostic outcome. Preserve first source/results and create a successor version for later computational corrections.",
+  "proof_limits": ["Only offline invented records; no real memory import, hosted service, authentication upgrade or population sensitivity claim", "Trusted caller identity and cooperating POSIX storage assumption remain; current-policy requery required after mutations", "Legacy bundle snapshots cannot be retracted, and no physical-media or external-copy erasure is established", "Whole-state timestamp validation adds work; no new hard latency or total-work bound is claimed"]
+}

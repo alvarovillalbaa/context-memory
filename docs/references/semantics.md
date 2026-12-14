@@ -1,6 +1,11 @@
 # Local memory semantics
 
-Last updated: 2026-10-31
+Last updated: 2026-11-16
+
+These are the retained 0.1.0 semantics. The opt-in
+[temporal admission profile](temporal-admissibility-v1.md) adds refusal of lost
+timestamp precision and malformed offsets before state use or mutation. It
+does not redirect the original API or establish caller/storage authenticity.
 
 `Memory(storage, source_priority)` uses `InMemoryStorage` by default. `JsonStorage`
 is a POSIX file adapter with cooperating-process locking and atomic replacement.

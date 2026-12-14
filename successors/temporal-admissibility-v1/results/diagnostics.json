@@ -1,0 +1,214 @@
+{
+  "all_expected": true,
+  "claim_limits": [
+    "Strict temporal admissibility only; original supported selector/export semantics otherwise remain.",
+    "Trusted caller identity, source authority, stored-state authenticity and policy truth are not established.",
+    "Fixed-reader snapshots do not establish current-policy authorization after later mutations.",
+    "No arbitrary-fraction engine, latency SLA, physical erasure, new scientific confirmation or human audit."
+  ],
+  "classification": "Retrospective exposed T2 integrity probes and retained invented-story replay; no public/personal data loaded",
+  "counterexamples": [
+    {
+      "case": "known_at-future-leak",
+      "event": {
+        "content_sha256": "4204bd28e4b997078de850bb509f21126b295bbb6871f34c855d39c37e90f7af",
+        "event_at": "2025-01-01T00:00:00Z",
+        "facts": {
+          "setting": 99
+        },
+        "id": "invented-future-known_at",
+        "kind": "source",
+        "observed_at": "2026-01-01T00:00:00.0000009Z",
+        "parents": [],
+        "principals": [
+          "researcher"
+        ],
+        "published_at": "2026-01-01T00:00:00.0000009Z",
+        "purposes": [
+          "benchmark"
+        ],
+        "scopes": [
+          "research"
+        ],
+        "source": "approved",
+        "source_version": "invented-future-known_at",
+        "supersedes": [],
+        "tenant": "tenant-a",
+        "text": "Invented approved setting",
+        "valid_from": "2025-01-01T00:00:00Z",
+        "valid_to": null
+      },
+      "exact_decimal_fraction_difference_seconds": {
+        "denominator": 1250000,
+        "numerator": 1
+      },
+      "input_sha256": "11f32eb40d2da58651b99895f1e13ec08d99a84bf3af80f5ecc26f5f2ef72987",
+      "legacy_datetime_values_equal": true,
+      "legacy_reader": {
+        "answer": {
+          "setting": 99
+        },
+        "status": "answered"
+      },
+      "legacy_selected_ids": [
+        "invented-future-known_at"
+      ],
+      "profile_error": "Timestamp loses nonzero sub-microsecond precision in the bound engine",
+      "profile_rejected": true,
+      "request": {
+        "as_of": "2026-02-01T00:00:00Z",
+        "keys": [
+          "setting"
+        ],
+        "known_at": "2026-01-01T00:00:00.0000001Z",
+        "max_bytes": 4096,
+        "max_latency_ms": 1000,
+        "max_tokens": 1024,
+        "operation": "lookup",
+        "principal": "researcher",
+        "purpose": "benchmark",
+        "query": "approved setting",
+        "scope": "research",
+        "strategy": "structured",
+        "tenant": "tenant-a"
+      },
+      "state_after_sha256": "1fc495edc96f7a728070290dbe7037d0754813e56c772e90ab656da43e602186",
+      "state_before_sha256": "1fc495edc96f7a728070290dbe7037d0754813e56c772e90ab656da43e602186"
+    },
+    {
+      "case": "as_of-future-leak",
+      "event": {
+        "content_sha256": "4204bd28e4b997078de850bb509f21126b295bbb6871f34c855d39c37e90f7af",
+        "event_at": "2026-01-01T00:00:00.0000009Z",
+        "facts": {
+          "setting": 99
+        },
+        "id": "invented-future-as_of",
+        "kind": "source",
+        "observed_at": "2025-01-01T00:00:00Z",
+        "parents": [],
+        "principals": [
+          "researcher"
+        ],
+        "published_at": "2025-01-01T00:00:00Z",
+        "purposes": [
+          "benchmark"
+        ],
+        "scopes": [
+          "research"
+        ],
+        "source": "approved",
+        "source_version": "invented-future-as_of",
+        "supersedes": [],
+        "tenant": "tenant-a",
+        "text": "Invented approved setting",
+        "valid_from": "2026-01-01T00:00:00.0000009Z",
+        "valid_to": null
+      },
+      "exact_decimal_fraction_difference_seconds": {
+        "denominator": 1250000,
+        "numerator": 1
+      },
+      "input_sha256": "fcfe8f6e9eb4bb33aa676b0ad2993ef8f83cdb7e39c28da45673b3091becbe5d",
+      "legacy_datetime_values_equal": true,
+      "legacy_reader": {
+        "answer": {
+          "setting": 99
+        },
+        "status": "answered"
+      },
+      "legacy_selected_ids": [
+        "invented-future-as_of"
+      ],
+      "profile_error": "Timestamp loses nonzero sub-microsecond precision in the bound engine",
+      "profile_rejected": true,
+      "request": {
+        "as_of": "2026-01-01T00:00:00.0000001Z",
+        "keys": [
+          "setting"
+        ],
+        "known_at": "2026-02-01T00:00:00Z",
+        "max_bytes": 4096,
+        "max_latency_ms": 1000,
+        "max_tokens": 1024,
+        "operation": "lookup",
+        "principal": "researcher",
+        "purpose": "benchmark",
+        "query": "approved setting",
+        "scope": "research",
+        "strategy": "structured",
+        "tenant": "tenant-a"
+      },
+      "state_after_sha256": "1fc495edc96f7a728070290dbe7037d0754813e56c772e90ab656da43e602186",
+      "state_before_sha256": "1fc495edc96f7a728070290dbe7037d0754813e56c772e90ab656da43e602186"
+    },
+    {
+      "case": "malformed-offset-minute",
+      "input": "2026-01-01T00:00:00+00:60",
+      "legacy_parsed": "2026-01-01T00:00:00+01:00",
+      "profile_error": "Timestamp offset fields are out of range",
+      "profile_rejected": true
+    }
+  ],
+  "network_and_dns_denied": true,
+  "new_empirical_observations": 0,
+  "new_independent_confirmatory_units": 0,
+  "old_source_and_outcomes_rewritten": false,
+  "profile": "ai05-temporal-admissibility/1.0.0",
+  "source_binding": {
+    "baseline_sha256": "a642367abe583e055c026cc970c1b0ea901b8379f62e6692fb098b9425d583ca",
+    "implementation_sha256": "7ab4aafc73072880af5c0e10b47c4449f3934613fcd15597549ff2d4915477df",
+    "owner_files": {
+      "protocols/freeze.json": "1ee1f40fd21fb7771ea89a7dd2fb3e14213cc3c370ceaaf3b5c23e9804965c75",
+      "src/context_memory/__init__.py": "b6204ea12e6aa12e85990ce209cf713dd29737e5fdf1da53832a0131c2b3da48",
+      "src/context_memory/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "src/context_memory/cli.py": "714bb225683bb9d33b421b19a14d46d428a0c251efe206c441fce48324379c69",
+      "src/context_memory/events.py": "b45b5419f1670270e03d5fd571e3edd0501ac382492ab5a1525bed11a8474de8",
+      "src/context_memory/examples.py": "df5c62f944093215ecfa3a1574176eae400c51f5e27d620bed2892c0a2723ec6",
+      "src/context_memory/memory.py": "c1a157e217ab2b5fc88449ab81f49b3f43ecbae4f88c7ef4f57eb61b4152cb8b",
+      "src/context_memory/storage.py": "fc7c57735eddead07f30e3b74a235f57c5e23a9e16425100b834a4b124b1b5ad",
+      "src/context_memory/views.py": "a7543f8c1a3a9436927e160d3b012944e1446df24208311ac85e640c5324382f"
+    },
+    "profile": "ai05-temporal-admissibility/1.0.0"
+  },
+  "source_freeze": {
+    "files": {
+      "baseline.json": "a642367abe583e055c026cc970c1b0ea901b8379f62e6692fb098b9425d583ca",
+      "protocol.json": "07b979f4fd61a9ab4eb9868bd1488a1f3009af71e3e5a2fc13591e4e769bd161",
+      "study.py": "875c995e61eb89e37c1785d1f5ca109e1542c7e55dbd02f217a0890e7a929b51",
+      "temporal.py": "7ab4aafc73072880af5c0e10b47c4449f3934613fcd15597549ff2d4915477df",
+      "tests/test_temporal.py": "b4188915d411d92c3e27fdf9885076713d35a686a457077760ca2fb036c6a9ae"
+    },
+    "frozen_at": "2026-11-16T20:38:53.381497Z",
+    "owner_inputs": {
+      "protocols/freeze.json": "1ee1f40fd21fb7771ea89a7dd2fb3e14213cc3c370ceaaf3b5c23e9804965c75",
+      "protocols/study.json": "217093993b4d50617cc0673b608ddde8f29b25cbcfc76ecb656a816f32a9cd15",
+      "results/main/dataset.json": "d1f9c5959ecaa122d05cd8b6a1d827d2c004a63a75f466c2543decc250a6b931",
+      "results/main/rows.json": "a6f052bfea5178889ea63ce42161742bde6d2bc5f759ff5f85934393510a00d4",
+      "results/pilot/dataset.json": "c6508c7d40eebb26fa5078981539669ac9242cdf86e519f4ef2d3966599f7b07",
+      "results/pilot/rows.json": "9b0345e069050d63a596b27f337229afeead98815d3a2c7df21f79e0f27176a1"
+    },
+    "profile": "ai05-temporal-admissibility/1.0.0",
+    "registration": "Local hash seal after exposed tests and same-team source review, before first successor diagnostic capture; no commit or prospective scientific preregistration"
+  },
+  "synthetic_compatibility_replay": [
+    {
+      "all_stable_rows_exact": true,
+      "compared_fields": "All fields except host latency_ms and deadline_overshoot; no latency equivalence claimed",
+      "retained_rows_sha256": "9b0345e069050d63a596b27f337229afeead98815d3a2c7df21f79e0f27176a1",
+      "rows": 1248,
+      "stable_rows_sha256": "c8147d5159158768777cd2b870dd6c2103fcd6ab4ee85eb188fe60aba812aec1",
+      "stage": "pilot",
+      "stories": 4
+    },
+    {
+      "all_stable_rows_exact": true,
+      "compared_fields": "All fields except host latency_ms and deadline_overshoot; no latency equivalence claimed",
+      "retained_rows_sha256": "a6f052bfea5178889ea63ce42161742bde6d2bc5f759ff5f85934393510a00d4",
+      "rows": 7488,
+      "stable_rows_sha256": "57cd05f2a6d037164ab756422261d0d5c530dd2ef558f85f90b219c49dd51516",
+      "stage": "main",
+      "stories": 24
+    }
+  ]
+}
