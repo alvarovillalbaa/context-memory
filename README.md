@@ -21,10 +21,10 @@ JSON-file store. The CLI trusts the local caller to supply identity and scope;
 it is not an authentication service. Use invented data for this research release.
 No hosted services, providers, external databases or model downloads are used.
 
-The opt-in [strict temporal profile](successors/temporal-admissibility-v1/README.md)
+The opt-in [strict temporal profile](successors/temporal-admissibility-v1.1/README.md)
 refuses timestamps that the original microsecond engine would compare with lost
-precision or normalize from malformed offsets. Its
-[migration note](docs/references/temporal-admissibility-v1.md) preserves the old
+precision or normalize from malformed clock or offset fields. The historical
+[v1.0 migration note](docs/references/temporal-admissibility-v1.md) preserves the old
 API, schemas and first outcomes; consumers are not automatically migrated.
 
 The [source specification](docs/sources/AI-05-context-memory.md) defines the
