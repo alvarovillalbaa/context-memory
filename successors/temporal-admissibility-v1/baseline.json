@@ -1,0 +1,14 @@
+{
+  "files": {
+    "protocols/freeze.json": "1ee1f40fd21fb7771ea89a7dd2fb3e14213cc3c370ceaaf3b5c23e9804965c75",
+    "src/context_memory/__init__.py": "b6204ea12e6aa12e85990ce209cf713dd29737e5fdf1da53832a0131c2b3da48",
+    "src/context_memory/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/context_memory/cli.py": "714bb225683bb9d33b421b19a14d46d428a0c251efe206c441fce48324379c69",
+    "src/context_memory/events.py": "b45b5419f1670270e03d5fd571e3edd0501ac382492ab5a1525bed11a8474de8",
+    "src/context_memory/examples.py": "df5c62f944093215ecfa3a1574176eae400c51f5e27d620bed2892c0a2723ec6",
+    "src/context_memory/memory.py": "c1a157e217ab2b5fc88449ab81f49b3f43ecbae4f88c7ef4f57eb61b4152cb8b",
+    "src/context_memory/storage.py": "fc7c57735eddead07f30e3b74a235f57c5e23a9e16425100b834a4b124b1b5ad",
+    "src/context_memory/views.py": "a7543f8c1a3a9436927e160d3b012944e1446df24208311ac85e640c5324382f"
+  },
+  "wire_version": "0.1.0"
+}

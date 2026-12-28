@@ -1,0 +1,93 @@
+{
+  "classification": "Retrospective exposed invented T2 probes; no public/personal dataset loaded, new empirical observations0 and independent confirmatory units0",
+  "commands": [
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:../research-contracts/src EXISTING_PYTHON -m unittest discover -s tests/unit -q",
+      "result": "PASS",
+      "tests": 30
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:successors/temporal-admissibility-v1 EXISTING_PYTHON -m unittest discover -s successors/temporal-admissibility-v1/tests -q",
+      "result": "PASS",
+      "tests": 10
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:.:successors/temporal-admissibility-v1 EXISTING_PYTHON successors/temporal-admissibility-v1/study.py --out successors/temporal-admissibility-v1/results/diagnostics.json",
+      "counterexamples": 3,
+      "invented_rows_replayed": 8736,
+      "result": "PASS"
+    },
+    {
+      "command": "git diff --check; added files individually checked with git diff --no-index --check",
+      "result": "PASS"
+    }
+  ],
+  "limits": [
+    "Strict temporal admissibility only; original supported selector/export semantics otherwise remain.",
+    "Trusted caller identity, source authority, stored-state authenticity and policy truth are not established.",
+    "Fixed-reader snapshots do not establish current-policy authorization after later mutations.",
+    "No arbitrary-fraction engine, latency SLA, physical erasure, new scientific confirmation or human audit.",
+    "Source-bound strict admission does not authenticate storage/caller/policy, repair all old export/selection semantics or prove current-policy authorization of completed snapshots.",
+    "All stable replay fields match except host latency_ms/deadline_overshoot; no new latency bound or timing equivalence is claimed.",
+    "Original unsupported timestamp inputs are retained and refused, never rounded or automatically deleted."
+  ],
+  "owner": "context-memory / AI-05",
+  "profile": "ai05-temporal-admissibility/1.0.0",
+  "publication": {
+    "branches": false,
+    "commits": false,
+    "remote_publication": false
+  },
+  "recorded_at": "2026-11-16T20:40:43.612466Z",
+  "result": {
+    "all_expected": true,
+    "bytes": 8917,
+    "compatibility_replay": [
+      {
+        "all_stable_rows_exact": true,
+        "compared_fields": "All fields except host latency_ms and deadline_overshoot; no latency equivalence claimed",
+        "retained_rows_sha256": "9b0345e069050d63a596b27f337229afeead98815d3a2c7df21f79e0f27176a1",
+        "rows": 1248,
+        "stable_rows_sha256": "c8147d5159158768777cd2b870dd6c2103fcd6ab4ee85eb188fe60aba812aec1",
+        "stage": "pilot",
+        "stories": 4
+      },
+      {
+        "all_stable_rows_exact": true,
+        "compared_fields": "All fields except host latency_ms and deadline_overshoot; no latency equivalence claimed",
+        "retained_rows_sha256": "a6f052bfea5178889ea63ce42161742bde6d2bc5f759ff5f85934393510a00d4",
+        "rows": 7488,
+        "stable_rows_sha256": "57cd05f2a6d037164ab756422261d0d5c530dd2ef558f85f90b219c49dd51516",
+        "stage": "main",
+        "stories": 24
+      }
+    ],
+    "counterexamples": 3,
+    "malformed_offset_anomaly_retained": true,
+    "network_and_dns_denied": true,
+    "observed_published_and_valid_from_future_leaks_retained": true,
+    "path": "successors/temporal-admissibility-v1/results/diagnostics.json",
+    "profile_refused_before_state_mutation": true,
+    "sha256": "906de910de4ab18dcc9353758a99b8e80ef31c212058d108674a3f558c4befd0"
+  },
+  "review": {
+    "result": "No blocking defect; exact timestamp/adapter/reader boundary inspected before freeze",
+    "reviewer": "Root coordination agent, same agent team; not independent human review"
+  },
+  "runtime": {
+    "dependency_installs": false,
+    "environment_mutation": false,
+    "python": "3.12.14",
+    "successor_runtime_dependencies": "Python standard library only"
+  },
+  "scope": "Opt-in strict timestamp admission before original memory state use or mutation; original0.1wire/selector retained",
+  "source": {
+    "baseline_revision": "4b8ff7f9c291a51ea5c1c9b2df40ee0a61055c60",
+    "frozen_successor_files": 5,
+    "original_freeze_exact": true,
+    "original_frozen_paths": 22,
+    "original_source_schemas_tests_protocols_experiments_results_benchmarks_examples_reports_unchanged": true,
+    "owner_inputs": 6,
+    "successor_freeze_sha256": "4b5c1a39206e7c5c109119399b13e67dda17a4a64d4e9122262aee7d6653eefa"
+  }
+}

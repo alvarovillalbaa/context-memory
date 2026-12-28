@@ -1,0 +1,20 @@
+{
+  "files": {
+    "baseline.json": "a642367abe583e055c026cc970c1b0ea901b8379f62e6692fb098b9425d583ca",
+    "protocol.json": "07b979f4fd61a9ab4eb9868bd1488a1f3009af71e3e5a2fc13591e4e769bd161",
+    "study.py": "875c995e61eb89e37c1785d1f5ca109e1542c7e55dbd02f217a0890e7a929b51",
+    "temporal.py": "7ab4aafc73072880af5c0e10b47c4449f3934613fcd15597549ff2d4915477df",
+    "tests/test_temporal.py": "b4188915d411d92c3e27fdf9885076713d35a686a457077760ca2fb036c6a9ae"
+  },
+  "frozen_at": "2026-11-16T20:38:53.381497Z",
+  "owner_inputs": {
+    "protocols/freeze.json": "1ee1f40fd21fb7771ea89a7dd2fb3e14213cc3c370ceaaf3b5c23e9804965c75",
+    "protocols/study.json": "217093993b4d50617cc0673b608ddde8f29b25cbcfc76ecb656a816f32a9cd15",
+    "results/main/dataset.json": "d1f9c5959ecaa122d05cd8b6a1d827d2c004a63a75f466c2543decc250a6b931",
+    "results/main/rows.json": "a6f052bfea5178889ea63ce42161742bde6d2bc5f759ff5f85934393510a00d4",
+    "results/pilot/dataset.json": "c6508c7d40eebb26fa5078981539669ac9242cdf86e519f4ef2d3966599f7b07",
+    "results/pilot/rows.json": "9b0345e069050d63a596b27f337229afeead98815d3a2c7df21f79e0f27176a1"
+  },
+  "profile": "ai05-temporal-admissibility/1.0.0",
+  "registration": "Local hash seal after exposed tests and same-team source review, before first successor diagnostic capture; no commit or prospective scientific preregistration"
+}
