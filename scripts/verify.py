@@ -46,8 +46,10 @@ def verify():
     freeze = load(ROOT / "protocols/freeze.json")
     for name, sha in freeze["files"].items():
         assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == sha, name
-    for row in load(ROOT / "docs/sources/package-provenance.json")["files"]:
-        assert hashlib.sha256((ROOT / row["path"]).read_bytes()).hexdigest() == row["sha256"]
+    for row in load(ROOT / "docs/provenance/package-provenance.json")["files"]:
+        # The supplied manifest retains its original archive paths.
+        path = row["path"].replace("docs/sources/", "docs/provenance/", 1)
+        assert hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == row["sha256"]
     public_manifest = load(ROOT / "benchmarks/public/manifest.json")
     assert hashlib.sha256((ROOT / "benchmarks/public/locomo-text-subset.json").read_bytes()).hexdigest() == public_manifest["local_sha256"]
     assert public_manifest["use"] == "personal noncommercial research only"

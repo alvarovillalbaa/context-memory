@@ -27,7 +27,7 @@ precision or normalize from malformed clock or offset fields. The historical
 [v1.0 migration note](docs/references/temporal-admissibility-v1.md) preserves the old
 API, schemas and first outcomes; consumers are not automatically migrated.
 
-The [source specification](docs/sources/AI-05-context-memory.md) defines the
+The [source specification](docs/provenance/AI-05-context-memory.md) defines the
 scope. Read the [report](reports/thesis.md), [acceptance map](docs/references/acceptance.md),
 [frozen protocol](protocols/study.json) and [main analysis](results/main/analysis.json).
 The primary temporal contrast is null; synthetic success does not transfer to
@@ -69,3 +69,5 @@ If validator dependencies already exist in a read-only environment, use
 nothing because Storage Guard was below reserve. `scripts/check_source_export.py`
 verifies gitless exports with networking denied; that is not fresh installation.
 Original study directories are immutable: verification replays in memory.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)

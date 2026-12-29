@@ -1,6 +1,6 @@
 # Working in context-memory
 
-Implement AI-05 only. Read README.md and docs/sources/AI-05-context-memory.md.
+Implement AI-05 only. Read README.md and docs/provenance/AI-05-context-memory.md.
 This is an offline research library, not an identity provider or hosted service.
 Callers supply trusted principal/tenant/scope; never connect real personal data.
 FND-01 owns portable envelopes. Preserve temporal provenance and original runs.
