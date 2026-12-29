@@ -2,7 +2,7 @@
 
 Last updated: 2026-10-31
 
-The four Markdown snapshots in this directory are byte-exact members of the
+The four Markdown snapshots in [the archive](docs/provenance/) are byte-exact members of the
 user's `eng-research-specs-2026-10-28.zip`; `package-provenance.json` binds them.
 The ZIP's dependencies table makes FND-01 mandatory and other AI integrations
 artifact exchanges or optional execution. Current sibling repository source and
@@ -26,3 +26,19 @@ reference only and was not imported or evaluated.
 GitHub's CLI initially returned metadata, then lost transport. The connected
 GitHub tools supplied the exact pinned license and data blob. The new private
 repository is personal, not a Clous platform integration.
+
+
+## Study inputs
+
+The [original specification](docs/provenance/AI-05-context-memory.md) records the proposed scope. Use the [current research unit](docs/research/context-memory/README.md) to distinguish proposed questions from measured outcomes.
+
+- [01-research-method.md](docs/provenance/01-research-method.md)
+- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
+- [03-execution-plan.md](docs/provenance/03-execution-plan.md)
+- [package-provenance.json](docs/provenance/package-provenance.json)
+
+Archive references preserve their recorded paths. Read the corresponding files in [docs/provenance](docs/provenance/).
+
+## Publication evidence
+
+The [publication review](docs/results/2026/12-14/publication.json) records the source comparison and its limits.
